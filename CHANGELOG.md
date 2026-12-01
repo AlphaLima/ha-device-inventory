@@ -2,6 +2,13 @@
 
 Versions follow [Semantic Versioning](https://semver.org/). Each version is a git tag `vX.Y.Z` and a GitHub release; HACS shows that number.
 
+## 1.19.1 – 2026-12-01
+- Everything from the 1.19.1 betas: column editor like in Entity Inventory (controls on hover below the heading, drag and drop, very narrow columns, long press or right click on a heading renames the column)
+- Phone: the tab bar hides while scrolling and returns when pulling down at the top (portrait and landscape)
+- Clicking the room of a device opens the area page in Home Assistant; its back arrow returns to the inventory
+- ESPHome: a device whose Status sensor reports Disconnected is shown offline (#2)
+- HACS installs from a release zip, so HACS shows the download count; release notes come from this changelog
+
 ## 1.19.1b6 – 2026-11-27
 - ESPHome: a device whose Status sensor reports Disconnected is shown offline, even if other entities are still available (#2)
 

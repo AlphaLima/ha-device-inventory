@@ -2,6 +2,10 @@
 
 Versions follow [Semantic Versioning](https://semver.org/). Each version is a git tag `vX.Y.Z` and a GitHub release; HACS shows that number.
 
+## 1.19.2 – 2026-12-03
+- Fix: Device Inventory stayed empty when a device has an identifier with more than two parts (e.g. Matter), ValueError too many values to unpack (#4)
+- New column Integration (after the manufacturer): shows which integration a device comes from, so devices that two integrations report show up as such (#3)
+
 ## 1.19.1 – 2026-12-01
 - Everything from the 1.19.1 betas: column editor like in Entity Inventory (controls on hover below the heading, drag and drop, very narrow columns, long press or right click on a heading renames the column)
 - Phone: the tab bar hides while scrolling and returns when pulling down at the top (portrait and landscape)

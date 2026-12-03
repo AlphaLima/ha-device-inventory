@@ -152,10 +152,11 @@ def _norm_mac(value: Any) -> str | None:
 
 def _mac_from_identifiers(dev: dr.DeviceEntry) -> str | None:
     """Some integrations (TP-Link, Tuya, ...) keep the MAC address only in the identifiers of the device."""
-    for _domain, ident in dev.identifiers:
-        mac = _norm_mac(ident)
-        if mac:
-            return mac
+    for identifier in dev.identifiers:  # usually (domain, id), but some integrations (e.g. Matter) use tuples with three or more items
+        for ident in identifier[1:]:
+            mac = _norm_mac(ident) if isinstance(ident, str) else None
+            if mac:
+                return mac
     return None
 
 

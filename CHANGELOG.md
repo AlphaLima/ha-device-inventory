@@ -2,6 +2,9 @@
 
 Versions follow [Semantic Versioning](https://semver.org/). Each version is a git tag `vX.Y.Z` and a GitHub release; HACS shows that number.
 
+## 1.19.3 – 2026-12-22
+- Home appliances: all devices of the WashData integration are listed, and more words are recognised (Spülmaschine, Gefrier…, freezer, microwave and more) (#5)
+
 ## 1.19.2 – 2026-12-03
 - Fix: Device Inventory stayed empty when a device has an identifier with more than two parts (e.g. Matter), ValueError too many values to unpack (#4)
 - New column Integration (after the manufacturer): shows which integration a device comes from, so devices that two integrations report show up as such (#3)

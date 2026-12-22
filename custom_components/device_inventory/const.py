@@ -166,10 +166,10 @@ FUNCTION_TABS = {
     "appliances": {
         "integrations": {
             "home_connect", "miele", "roborock", "dreame_vacuum", "ecovacs", "roomba", "irobot", "neato", "eufy_robovac", "lg_thinq", "whirlpool",
-            "electrolux_ocp", "hon", "smartthings_appliance", "liebherr", "quooker", "dyson", "dyson_local", "tefal", "smarter",
+            "electrolux_ocp", "hon", "smartthings_appliance", "liebherr", "quooker", "dyson", "dyson_local", "tefal", "smarter", "ha_washdata",
         },
         "maker": r"\b(bsh|bosch|siemens|miele|neff|gaggenau|constructa|aeg|electrolux|liebherr|whirlpool|roborock|dreame|ecovacs|irobot|roomba|quooker|dyson|krups|delonghi|de'?longhi|jura|thermomix|vorwerk)\b",
-        "text": r"(geschirrsp|dishwasher|waschmaschine|washing|trockner|dryer|k\u00fchlschrank|fridge|backofen|oven|herd|cooker|kaffeemaschine|coffee|staubsauger|vacuum|saugroboter|quooker|dunstabzug)",
+        "text": r"(geschirrsp|sp\u00fclmaschine|spuelmaschine|dishwasher|vaatwasser|lave-?vaisselle|lavastoviglie|gefrier|freezer|mikrowelle|microwave|waschmaschine|washing|trockner|dryer|k\u00fchlschrank|fridge|backofen|oven|herd|cooker|kaffeemaschine|coffee|staubsauger|vacuum|saugroboter|quooker|dunstabzug)",
     },
     "cameras": {
         "integrations": {
